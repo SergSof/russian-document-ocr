@@ -6,6 +6,8 @@
 
 Extract Russian text from uploaded document images while preserving reading order.
 
+**Data privacy was a requirement.** At runtime, both YOLO and TrOCR can run locally on the customer’s infrastructure; the pipeline does not send documents to external OCR services.
+
 ## How it works
 
 1. **Word detection.** A YOLO model locates words, including short prepositions. The system crops each detection and records its coordinates.
